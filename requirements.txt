@@ -1,6 +1,25 @@
+# Core libraries for data manipulation and analysis
 numpy
 pandas
+
+# Deep learning frameworks
 tensorflow
+keras
+torch
+torchvision
+
+# Image processing
+opencv-python
+
+# Machine learning
 scikit-learn
+
+# Plotting and visualization
 matplotlib
+
+# Web framework for deployment
+fastapi
+uvicorn
+
+# Jupyter environment
 jupyter
