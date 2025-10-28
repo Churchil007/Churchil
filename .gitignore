@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+pip-selfcheck.json
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Data
+.DS_Store
+*.csv
+*.zip
+*.gz
+*.tgz
+*.dat
+*.pkl
+*.hdf5
+*.h5
+*.npy
+*.npz
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# Logs
+*.log
